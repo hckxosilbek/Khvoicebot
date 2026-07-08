@@ -1,0 +1,10 @@
+aiogram>=3.19
+asyncpg>=0.30
+openai>=1.30
+groq>=0.9
+pydub>=0.25
+reportlab>=4.0
+python-dotenv>=1.0
+aiofiles>=24.0
+noisereduce>=3.0
+scipy>=1.11
