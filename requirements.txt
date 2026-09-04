@@ -8,3 +8,5 @@ python-dotenv>=1.0
 aiofiles>=24.0
 noisereduce>=3.0
 scipy>=1.11
+yt-dlp>=2025.01.15
+edge-tts>=7.0.0

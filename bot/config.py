@@ -6,6 +6,10 @@ from pathlib import Path
 # .env faylidagi oʻzgaruvchilarni tizimga yuklash
 load_dotenv()
 
+# Terminalda kalit o'qildimi yoki yo'qmi, srazu tekshiramiz
+print("\n" + "="*40)
+print("TEKSHIRUV - GROQ KALIT:", os.getenv("GROQ_API_KEY"))
+print("="*40 + "\n")
 @dataclass
 class Config:
     bot_token: str = os.getenv("BOT_TOKEN", "")
